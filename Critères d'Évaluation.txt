@@ -1,0 +1,15 @@
+Critères d'Évaluation :
+1. Frontend (React) :
+-L’application ajoute une tâche si le formulaire envoie les données au backend et met à jour l’état.
+ Les tâches s’affichent si elles sont récupérées et rendues avec un .map().
+  L’état change correctement si la liste est rechargée après un ajout.
+
+2. Backend (Node.js + Express + MongoDB) :
+
+-Le serveur est correct si les routes GET et POST renvoient des réponses valides.
+ Les tâches sont bien gérées si MongoDB enregistre et renvoie correctement les données via Mongoose.
+
+3. Interaction Frontend-Backend :
+
+- La communication fonctionne si Axios récupère et envoie les données sans erreur.
+ Le CORS est bien configuré si Express autorise les requêtes du frontend.
